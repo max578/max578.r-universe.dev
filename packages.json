@@ -93,5 +93,20 @@
     "package": "janusplot",
     "url": "https://github.com/max578/janusplot",
     "branch": "main"
+  },
+  {
+    "package": "flexyBayes",
+    "url": "https://github.com/max578/flexyBayes",
+    "branch": "main"
+  },
+  {
+    "package": "gretaR",
+    "url": "https://github.com/max578/gretaR",
+    "branch": "main"
+  },
+  {
+    "package": "quorum",
+    "url": "https://github.com/max578/quorum",
+    "branch": "main"
   }
 ]
