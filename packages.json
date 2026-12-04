@@ -108,5 +108,10 @@
     "package": "quorum",
     "url": "https://github.com/max578/quorum",
     "branch": "main"
+  },
+  {
+    "package": "flexySelect",
+    "url": "https://github.com/max578/flexySelect",
+    "branch": "main"
   }
 ]
